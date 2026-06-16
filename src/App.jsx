@@ -1,8 +1,14 @@
+import Form from "./components/Form"
+import SaveButton from "./components/SaveButton"
+import StatusBar from "./components/StatusBar"
+
 function App() {
 
   return (
     <div>
-      <h3>Cutom hooks</h3>
+      <StatusBar />
+      <SaveButton /><hr />
+      <Form/>
     </div>
   )
 }
